@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "save-page-as-md"
+version = "0.1.0a0"
+description = "Download a webpage and save its content as Markdown, organizing the output on disk to mirror the webpage's domain and path."
+readme = "README.md"
+requires-python = ">=2"
+license = "MIT"
+authors = [
+  { name="Jifeng Wu", email="jifengwu2k@gmail.com" }
+]
+classifiers = [
+    "Programming Language :: Python :: 2",
+    "Programming Language :: Python :: 3",
+    "Operating System :: OS Independent",
+]
+dependencies = [
+    "markdownify"
+]
+
+[project.urls]
+"Homepage" = "https://github.com/jifengwu2k/save-page-as-md"
+"Bug Tracker" = "https://github.com/jifengwu2k/save-page-as-md/issues"
