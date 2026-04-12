@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "save-page-as-md"
-version = "0.1.0a0"
+version = "0.1.0a1"
 description = "Download a webpage and save its content as Markdown, organizing the output on disk to mirror the webpage's domain and path."
 readme = "README.md"
 requires-python = ">=2"
@@ -18,8 +18,12 @@ classifiers = [
     "Operating System :: OS Independent",
 ]
 dependencies = [
+    "fspathverbs",
     "markdownify"
 ]
+
+[project.scripts]
+save_page_as_md = "save_page_as_md:main"
 
 [project.urls]
 "Homepage" = "https://github.com/jifengwu2k/save-page-as-md"

@@ -7,11 +7,12 @@ Download a webpage and save its content as Markdown, organizing the output on di
 ```bash
 pip install save-page-as-md
 ```
+After installation, run it as `save_page_as_md`.
 
 ## Usage
 
 ```bash
-python -m save_page_as_md <URL> [-o OUTPUT]
+save_page_as_md <URL> [-o OUTPUT]
 ```
 
 - `-o OUTPUT`, `--output OUTPUT`: Optional. File path to write output Markdown.
@@ -23,7 +24,7 @@ python -m save_page_as_md <URL> [-o OUTPUT]
 **Save the Python Wikipedia page in a folder structure mirroring its URL:**
 
 ```bash
-python -m save_page_as_md https://en.wikipedia.org/wiki/Python_(programming_language)
+save_page_as_md https://en.wikipedia.org/wiki/Python_(programming_language)
 ```
 
 Output will be placed in the directory:
@@ -35,13 +36,13 @@ Output will be placed in the directory:
 Save to a custom file:
 
 ```bash
-python -m save_page_as_md https://example.com -o example.md
+save_page_as_md https://example.com -o example.md
 ```
 
 Print Markdown to the terminal:
 
 ```bash
-python -m save_page_as_md https://example.com -o -
+save_page_as_md https://example.com -o -
 ```
 
 ## Caveats
